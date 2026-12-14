@@ -3,7 +3,8 @@
 
 
 ## 🌐 Socials:
-www.linkedin.com/in/vishal-chauhan-306554431
+LinkedIn- www.linkedin.com/in/vishal-chauhan-306554431
+LeetCode- https://leetcode.com/u/vishal_chauhan13/
 
 
 
